@@ -27,7 +27,7 @@
     "gatsby-remark-responsive-iframe": "^6.16.0",
     "gatsby-remark-smartypants": "^6.16.0",
     "gatsby-source-filesystem": "^5.16.0",
-    "gatsby-transformer-remark": "^6.16.0",
+    "gatsby-transformer-remark": "^6.16.1",
     "gatsby-transformer-sharp": "^5.16.0",
     "prismjs": "^1.30.0",
     "react": "^18.3.1",
