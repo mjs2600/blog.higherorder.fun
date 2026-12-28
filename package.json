@@ -22,7 +22,7 @@
     "gatsby-plugin-react-helmet": "^6.16.0",
     "gatsby-plugin-sharp": "^5.16.0",
     "gatsby-remark-copy-linked-files": "^6.16.0",
-    "gatsby-remark-images": "^7.16.0",
+    "gatsby-remark-images": "^7.16.1",
     "gatsby-remark-prismjs": "^7.16.0",
     "gatsby-remark-responsive-iframe": "^6.16.0",
     "gatsby-remark-smartypants": "^6.16.0",
